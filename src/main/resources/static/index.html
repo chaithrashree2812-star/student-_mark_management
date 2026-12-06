@@ -7,21 +7,326 @@
 @media(max-width:1050px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}}@media(max-width:760px){.sidebar{width:0;padding:0;overflow:hidden}.sidebar.open{width:248px;padding:22px 16px}.main{margin-left:0;padding:18px 13px}.mobile-menu{display:inline-block}.date-pill{display:none}.page-title{font-size:20px}.stats{gap:9px}.stat{padding:13px}.stat strong{font-size:23px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.report-grid{grid-template-columns:1fr 1fr}}
 @media print{.sidebar,.topbar button,.tools,.btn{display:none!important}.main{margin:0;padding:0}.section{display:none!important}#reports{display:block!important}.panel,.stat{box-shadow:none}}
 
-/* StudentHub: Charcoal & Electric Blue accessibility-first theme */
-:root{--navy:#171c27;--blue:#087df0;--ink:#202938;--muted:#667386;--line:#dfe5ee;--bg:#f3f6fa}
-body{font-size:15px;background:#f3f6fa;color:#202938}
-.sidebar{background:linear-gradient(180deg,#171c27 0%,#222b3a 100%);color:#e7eef9;width:260px}
-.brand{font-size:22px;padding-bottom:30px}.brand i{background:linear-gradient(135deg,#29a0ff,#087df0);color:white}
-.nav-label{font-size:12px;color:#91a1b6}.nav-btn{font-size:15px;padding:13px 12px;color:#d1dbea}.nav-btn i{font-size:19px}.nav-btn.active{background:#087df0;color:#fff;box-shadow:inset 3px 0 #8ccaff}.nav-btn:hover{background:#ffffff18;color:white}
-.main{margin-left:260px;padding:30px 34px 48px}.page-title{font-size:29px}.eyebrow{font-size:12px}.sub{font-size:15px}.date-pill{font-size:13px}.avatar{background:#e2f1ff;color:#087df0}
-.welcome{background:linear-gradient(110deg,#202938,#26384f 55%,#087df0);padding:30px 32px}.welcome h2{font-size:27px}.welcome p{font-size:15px;line-height:1.6}
-.stat,.panel{border-color:#e2e8f0;box-shadow:0 7px 22px #1720330a}.stat{padding:20px}.stat-head{font-size:12px}.stat strong{font-size:32px}.stat small{font-size:13px}.stat-icon{background:#e5f2ff!important;color:#087df0!important}
-.panel{padding:21px}.panel h3{font-size:17px}.hint{font-size:13px;line-height:1.5}.chart-box{height:270px}.person b{font-size:14px}.person small{font-size:12px}.score{font-size:14px}.initial{background:#e5f2ff;color:#087df0;font-size:13px}
-.table{font-size:14px}.table th{font-size:12px;padding:14px 16px}.table td{padding:14px 16px}.grade{font-size:12px;padding:6px 10px}.btn{font-size:13px;padding:10px 14px}.btn-primary{background:#087df0;border-color:#087df0}.btn-primary:hover{background:#0668c9;border-color:#0668c9}.btn-soft{background:#e5f2ff;color:#086bc9;border-color:#cce5ff}
-.form-control,.form-select{font-size:15px;padding:12px 13px;min-height:46px}.field label{font-size:13px}.grade-preview{font-size:14px;padding:15px}.report-box{padding:18px}.report-box small{font-size:12px}.report-box strong{font-size:27px}.empty{font-size:14px}.progress-bar{background:linear-gradient(90deg,#087df0,#72b8ff)}
-.rank{font-size:13px}.side-foot{font-size:13px}.table-responsive{width:100%}
-@media(max-width:1050px){.sidebar{width:260px}.main{margin-left:260px;padding:24px 20px}}
-@media(max-width:760px){.sidebar{width:0}.sidebar.open{width:260px}.main{margin-left:0;padding:18px 13px}.page-title{font-size:23px}.welcome h2{font-size:23px}.stat strong{font-size:27px}.stat-head{font-size:11px}.stat small{font-size:12px}.panel{padding:16px}.table{font-size:13px}}
+/* StudentHub: Premium Purple & White Theme */
+
+:root {
+    --navy: #31205f;
+    --blue: #800020;
+    --ink: #302128;
+    --muted: #817b92;
+    --line: #ebe6f5;
+    --bg: #fbf6f7;
+}
+
+body {
+    font-size: 15px;
+    background: #fbf6f7;
+    color: #302128;
+}
+
+/* Sidebar */
+.sidebar {
+    background: linear-gradient(180deg, #2b0b16 0%, #4a1025 100%);
+    color: #f3edff;
+    width: 260px;
+}
+
+.brand {
+    font-size: 22px;
+    padding-bottom: 30px;
+}
+
+.brand i {
+    background: linear-gradient(135deg, #c56b83, #800020);
+    color: white;
+}
+
+.nav-label {
+    font-size: 12px;
+    color: #b6a8d8;
+}
+
+.nav-btn {
+    font-size: 15px;
+    padding: 13px 12px;
+    color: #ded5f2;
+}
+
+.nav-btn i {
+    font-size: 19px;
+}
+
+.nav-btn.active {
+    background: #800020;
+    color: #fff;
+    box-shadow: inset 3px 0 #d7c6ff;
+}
+
+.nav-btn:hover {
+    background: #ffffff18;
+    color: white;
+}
+
+/* Main content */
+.main {
+    margin-left: 260px;
+    padding: 30px 34px 48px;
+}
+
+.page-title {
+    font-size: 29px;
+}
+
+.eyebrow {
+    font-size: 12px;
+}
+
+.sub {
+    font-size: 15px;
+}
+
+.date-pill {
+    font-size: 13px;
+}
+
+.avatar {
+    background: #f3e5e9;
+    color: #800020;
+}
+
+/* Welcome banner */
+.welcome {
+    background: linear-gradient(
+        110deg,
+        #4a1025,
+        #800020 65%,
+        #a88bea
+    );
+    padding: 30px 32px;
+}
+
+.welcome h2 {
+    font-size: 27px;
+}
+
+.welcome p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Dashboard cards */
+.stat,
+.panel {
+    border-color: #ebe6f5;
+    box-shadow: 0 7px 22px #31205f0a;
+}
+
+.stat {
+    padding: 20px;
+}
+
+.stat-head {
+    font-size: 12px;
+}
+
+.stat strong {
+    font-size: 32px;
+}
+
+.stat small {
+    font-size: 13px;
+}
+
+.stat-icon {
+    background: #f3e5e9 !important;
+    color: #800020 !important;
+}
+
+/* Panels and charts */
+.panel {
+    padding: 21px;
+}
+
+.panel h3 {
+    font-size: 17px;
+}
+
+.hint {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.chart-box {
+    height: 270px;
+}
+
+.person b {
+    font-size: 14px;
+}
+
+.person small {
+    font-size: 12px;
+}
+
+.score {
+    font-size: 14px;
+}
+
+.initial {
+    background: #f3e5e9;
+    color: #800020;
+    font-size: 13px;
+}
+
+/* Tables */
+.table {
+    font-size: 14px;
+}
+
+.table th {
+    font-size: 12px;
+    padding: 14px 16px;
+    background: #f5f1fc;
+}
+
+.table td {
+    padding: 14px 16px;
+}
+
+.grade {
+    font-size: 12px;
+    padding: 6px 10px;
+}
+
+/* Buttons */
+.btn {
+    font-size: 13px;
+    padding: 10px 14px;
+}
+
+.btn-primary {
+    background: #800020;
+    border-color: #800020;
+}
+
+.btn-primary:hover {
+    background: #603bbd;
+    border-color: #603bbd;
+}
+
+.btn-soft {
+    background: #f3e5e9;
+    color: #6846c1;
+    border-color: #dfd3ff;
+}
+
+/* Forms */
+.form-control,
+.form-select {
+    font-size: 15px;
+    padding: 12px 13px;
+    min-height: 46px;
+}
+
+.field label {
+    font-size: 13px;
+}
+
+.grade-preview {
+    font-size: 14px;
+    padding: 15px;
+}
+
+/* Reports */
+.report-box {
+    padding: 18px;
+    background: #faf8ff;
+}
+
+.report-box small {
+    font-size: 12px;
+}
+
+.report-box strong {
+    font-size: 27px;
+}
+
+.empty {
+    font-size: 14px;
+}
+
+/* Chart progress bars */
+.progress-bar {
+    background: linear-gradient(90deg, #800020, #c56b83);
+}
+
+/* Ranking */
+.rank {
+    font-size: 13px;
+}
+
+.side-foot {
+    font-size: 13px;
+}
+
+.table-responsive {
+    width: 100%;
+}
+
+/* Responsive design */
+@media(max-width:1050px) {
+    .sidebar {
+        width: 260px;
+    }
+
+    .main {
+        margin-left: 260px;
+        padding: 24px 20px;
+    }
+}
+
+@media(max-width:760px) {
+    .sidebar {
+        width: 0;
+    }
+
+    .sidebar.open {
+        width: 260px;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 18px 13px;
+    }
+
+    .page-title {
+        font-size: 23px;
+    }
+
+    .welcome h2 {
+        font-size: 23px;
+    }
+
+    .stat strong {
+        font-size: 27px;
+    }
+
+    .stat-head {
+        font-size: 11px;
+    }
+
+    .stat small {
+        font-size: 12px;
+    }
+
+    .panel {
+        padding: 16px;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+}
 
 
 /* Custom in-page success notification; no browser confirmation popup */
@@ -72,7 +377,9 @@ body{font-size:15px;background:#f3f6fa;color:#202938}
 const API='/api/v1/marks', $=id=>document.getElementById(id);let records=[],charts={};const titles={dashboard:['Dashboard Overview','Track student results and academic performance.'],add:['Add Student','Create or update a student examination record.'],records:['Student Records','Search, sort, export and manage all saved records.'],analytics:['Performance Analytics','Compare marks and explore grade distribution.'],reports:['Reports','Review class pass rate and examination summaries.'],subjects:['Subjects','Review the subjects represented in saved examination records.'],settings:['Settings','Application and grading configuration.']};
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}function grade(m){m=Number(m);return m>=90?'A+':m>=80?'A':m>=70?'B':m>=60?'C':m>=50?'D':'F'}function gc(g){return ['A+','A'].includes(g)?'gA':`g${g}`}function initials(n){return String(n||'?').trim().split(/\s+/).slice(0,2).map(x=>x[0]||'').join('').toUpperCase()}function ranked(){return [...records].sort((a,b)=>Number(b.marks)-Number(a.marks)||String(a.studentName).localeCompare(String(b.studentName)))}function msg(t,type='success'){$('alerts').innerHTML=`<div class="alert alert-${type} alert-dismissible fade show">${esc(t)}<button class="btn-close" data-bs-dismiss="alert"></button></div>`;window.scrollTo({top:0,behavior:'smooth'})}async function req(url,opts={}){let r=await fetch(url,{...opts,headers:{'Content-Type':'application/json',...(opts.headers||{})}});if(!r.ok){let t=await r.text();try{t=Object.values(JSON.parse(t)).join(' · ')||t}catch{}throw Error(t||r.statusText)}return r.status===204?null:r.json()}
 function go(p){document.querySelectorAll('.section').forEach(x=>x.classList.toggle('active',x.id===p));document.querySelectorAll('.nav-btn').forEach(x=>x.classList.toggle('active',x.dataset.page===p));$('heading').textContent=titles[p][0];$('subheading').textContent=titles[p][1];$('sidebar').classList.remove('open');if(p==='records')drawRecords();if(p==='analytics')drawAnalytics();if(p==='reports')drawReports();if(p==='subjects')drawSubjects();window.scrollTo(0,0)}document.querySelectorAll('.nav-btn').forEach(b=>b.onclick=()=>go(b.dataset.page));document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));$('menuBtn').onclick=()=>$('sidebar').classList.toggle('open');$('today').textContent=new Intl.DateTimeFormat('en-IN',{day:'2-digit',month:'short',year:'numeric'}).format(new Date());$('refresh').onclick=load;
-function chart(id,type,labels,data,opts={}){if(charts[id])charts[id].destroy();let axis=type==='bar'?{x:{beginAtZero:true,max:100,grid:{color:'#eff2f7'},ticks:{font:{size:10}}},y:{grid:{display:false},ticks:{font:{size:10}}}}:{};charts[id]=new Chart($(id),{type,data:{labels,datasets:[{label:type==='doughnut'?'Records':'Marks',data,backgroundColor:type==='doughnut'?['#1687ff','#43a5ff','#70bfff','#9bcfff','#c3e3ff','#dceeff']:labels.map((_,i)=>i===0?'#087df0':'#72b8ff'),borderRadius:7,borderWidth:0,barThickness:18}]},options:{responsive:true,maintainAspectRatio:false,indexAxis:type==='bar'?'y':'x',plugins:{legend:{display:type==='doughnut',position:'bottom',labels:{usePointStyle:true,boxWidth:7,font:{size:10}}}},scales:type==='doughnut'?{}:axis,...opts}})}function counts(){return ['A+','A','B','C','D','F'].map(g=>records.filter(r=>grade(r.marks)===g).length)}function badge(g){return `<span class="grade ${gc(g)}">${g}</span>`}function row(r,actions=false){return `<tr><td><b>${esc(r.studentId)}</b></td><td><div class="student"><span class="initial">${esc(initials(r.studentName))}</span>${esc(r.studentName)}</div></td><td>${esc(r.subject)}</td><td><b>${Number(r.marks)}</b> /100</td><td>${badge(grade(r.marks))}</td><td>${esc(r.examDate)}</td>${actions?`<td><button class="btn btn-soft me-1" onclick="edit(${Number(r.studentId)})"><i class="bi bi-pencil"></i> Edit</button><button class="btn btn-outline-danger" onclick="del(${Number(r.studentId)})"><i class="bi bi-trash"></i></button></td>`:''}</tr>`}
+function chart(id,type,labels,data,opts={}){if(charts[id])charts[id].destroy();let axis=type==='bar'?{x:{beginAtZero:true,max:100,grid:{color:'#eff2f7'},ticks:{font:{size:10}}},y:{grid:{display:false},ticks:{font:{size:10}}}}:{};charts[id]=new Chart($(id),{type,data:{labels,datasets:[{label:type==='doughnut'?'Records':'Marks',data,backgroundColor: type === 'doughnut'
+    ? ['#800020','#a33b59','#c56b83','#d99aaa','#e8c2cc','#f3e5e9']
+    : labels.map((_, i) => i === 0 ? '#800020' : '#c56b83'),borderRadius:7,borderWidth:0,barThickness:18}]},options:{responsive:true,maintainAspectRatio:false,indexAxis:type==='bar'?'y':'x',plugins:{legend:{display:type==='doughnut',position:'bottom',labels:{usePointStyle:true,boxWidth:7,font:{size:10}}}},scales:type==='doughnut'?{}:axis,...opts}})}function counts(){return ['A+','A','B','C','D','F'].map(g=>records.filter(r=>grade(r.marks)===g).length)}function badge(g){return `<span class="grade ${gc(g)}">${g}</span>`}function row(r,actions=false){return `<tr><td><b>${esc(r.studentId)}</b></td><td><div class="student"><span class="initial">${esc(initials(r.studentName))}</span>${esc(r.studentName)}</div></td><td>${esc(r.subject)}</td><td><b>${Number(r.marks)}</b> /100</td><td>${badge(grade(r.marks))}</td><td>${esc(r.examDate)}</td>${actions?`<td><button class="btn btn-soft me-1" onclick="edit(${Number(r.studentId)})"><i class="bi bi-pencil"></i> Edit</button><button class="btn btn-outline-danger" onclick="del(${Number(r.studentId)})"><i class="bi bi-trash"></i></button></td>`:''}</tr>`}
 function drawDashboard(){let n=records.length,s=records.reduce((a,r)=>a+Number(r.marks),0),rs=ranked(),hi=rs[0],lo=rs[n-1],pass=records.filter(r=>r.marks>=40).length;$('total').textContent=n;$('high').textContent=hi?`${hi.marks}/100`:'—';$('highName').textContent=hi?hi.studentName:'Top result';$('low').textContent=lo?`${lo.marks}/100`:'—';$('lowName').textContent=lo?lo.studentName:'Lowest result';$('average').textContent=n?(s/n).toFixed(1):'—';$('passes').textContent=pass;$('fails').textContent=n-pass;$('passRate').textContent=n?`${(pass/n*100).toFixed(1)}%`:'0%';$('subjects').textContent=new Set(records.map(r=>r.subject.toLowerCase())).size;$('topList').innerHTML=rs.slice(0,3).map((r,i)=>`<div class="top-person"><span class="rank r${i+1}">${i+1}</span><span class="initial">${esc(initials(r.studentName))}</span><div class="person"><b>${esc(r.studentName)}</b><small>${esc(r.subject)} · ${grade(r.marks)}</small><div class="progress"><div class="progress-bar" style="width:${Math.min(100,r.marks)}%"></div></div></div><span class="score">${r.marks}/100</span></div>`).join('')||'<div class="empty">Add records to see top performers.</div>';$('recent').innerHTML=[...records].sort((a,b)=>String(b.examDate).localeCompare(String(a.examDate))).slice(0,5).map(r=>row(r)).join('')||'<tr><td colspan="6" class="empty">No student records yet.</td></tr>';if(n){chart('leaderChart','bar',rs.slice(0,12).map(r=>r.studentName),rs.slice(0,12).map(r=>r.marks),{plugins:{legend:{display:false}}});chart('gradeChart','doughnut',['A+','A','B','C','D','F'],counts())}else{Object.keys(charts).forEach(k=>{charts[k].destroy();delete charts[k]})}}
 function drawRecords(){let q=$('search').value.toLowerCase().trim(),g=$('gradeFilter').value,s=$('sort').value,arr=records.filter(r=>(!q||`${r.studentName} ${r.subject}`.toLowerCase().includes(q))&&(!g||grade(r.marks)===g));if(s==='high')arr.sort((a,b)=>b.marks-a.marks);if(s==='low')arr.sort((a,b)=>a.marks-b.marks);if(s==='name')arr.sort((a,b)=>a.studentName.localeCompare(b.studentName));if(s==='date')arr.sort((a,b)=>String(b.examDate).localeCompare(String(a.examDate)));$('recordCount').textContent=`Showing ${arr.length} of ${records.length} saved records`;$('recordRows').innerHTML=arr.map(r=>row(r,true)).join('')||'<tr><td colspan="7" class="empty">No matching student records.</td></tr>'}['search','gradeFilter','sort'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',drawRecords));
 function drawAnalytics(){let rs=ranked(),n=rs.length;$('aTotal').textContent=n;$('aHigh').textContent=n?rs[0].marks:'—';$('aLow').textContent=n?rs[n-1].marks:'—';$('aAvg').textContent=n?(rs.reduce((s,r)=>s+Number(r.marks),0)/n).toFixed(1):'—';$('rankRows').innerHTML=rs.map((r,i)=>`<tr><td><span class="rank r${i+1}">${i+1}</span></td><td>${esc(r.studentName)}</td><td>${esc(r.subject)}</td><td><b>${r.marks}</b></td><td>${badge(grade(r.marks))}</td></tr>`).join('')||'<tr><td colspan="5" class="empty">No results to rank.</td></tr>';if(n){chart('analyticsBar','bar',rs.map(r=>r.studentName),rs.map(r=>r.marks),{plugins:{legend:{display:false}}});chart('analyticsGrade','doughnut',['A+','A','B','C','D','F'],counts())}}
