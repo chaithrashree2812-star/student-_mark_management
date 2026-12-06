@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: student-mark-management
+    runtime: docker
+    plan: free
+    autoDeploy: true
