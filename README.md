@@ -199,5 +199,5 @@ GitHub: [chaithrashree2812-star](https://github.com/chaithrashree2812-star)
 
 ---
 
-⭐ If you find this project useful, consider giving it a star on GitHub.
+
 
