@@ -1,5 +1,8 @@
 # StudentHub – Student Mark Management System
 
+<img width="1917" height="957" alt="image" src="https://github.com/user-attachments/assets/7dbe9f99-9bb2-45e0-865d-fb88f4e33fce" />
+
+
 A web-based **Student Mark Management System** developed using Spring Boot 3.3.5 and Java 17. StudentHub provides a responsive dashboard to manage student examination records, calculate grades, analyze academic performance, and generate reports.
 
 🚀 **Live Demo:** [Student Mark Management System](https://student-mark-management-production-6132c1fc.up.railway.app/)
