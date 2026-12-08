@@ -1,7 +1,24 @@
 # StudentHub – Student Mark Management System
 
-<img width="1917" height="957" alt="image" src="https://github.com/user-attachments/assets/7dbe9f99-9bb2-45e0-865d-fb88f4e33fce" />
+<img width="1917" height="957" alt="image" src="https://github.com/user-attachments/assets/bec78d5b-b0d8-4c47-9607-f9e95edad1fa" />
 
+<img width="1915" height="966" alt="image" src="https://github.com/user-attachments/assets/86beab96-a4c3-4d0a-b909-18c9c8e92f08" />
+
+<img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/885e416f-51f2-4fbd-b14a-230ca0e02666" />
+
+<img width="1917" height="958" alt="image" src="https://github.com/user-attachments/assets/632dd1cb-1838-4cf0-bd73-798321850102" />
+
+<img width="1907" height="958" alt="image" src="https://github.com/user-attachments/assets/b9f999cd-22a1-4462-bb32-77732264ba64" />
+
+<img width="1911" height="935" alt="image" src="https://github.com/user-attachments/assets/a3212dea-4a80-464b-a2ef-090a72505cbf" />
+
+<img width="1910" height="942" alt="image" src="https://github.com/user-attachments/assets/89ab838a-5a04-4e31-b362-14d2cc7740c8" />
+
+<img width="1917" height="973" alt="image" src="https://github.com/user-attachments/assets/cb7a0222-4d7f-4cc9-b06d-34bee5b13e9d" />
+
+<img width="1701" height="842" alt="image" src="https://github.com/user-attachments/assets/aed0aea6-338a-4a8f-9913-7596a361ad7c" />
+
+<img width="1700" height="720" alt="image" src="https://github.com/user-attachments/assets/cb3c803e-8c59-49f0-ba54-a85a319dfd95" />
 
 
 A web-based **Student Mark Management System** developed using Spring Boot 3.3.5 and Java 17. StudentHub provides a responsive dashboard to manage student examination records, calculate grades, analyze academic performance, and generate reports.
